@@ -1,84 +1,99 @@
-<h1 align="center">Hi 👋, I'm Khushbu Raut</h1>
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F78FB3&center=true&vCenter=true&width=640&height=50&lines=Hi%2C+I'm+Khushbu+Raut+%F0%9F%91%8B;B.Tech+CSE+%7C+Web+Dev+%2B+Data+Analytics+%F0%9F%92%BB;Turning+ideas+into+working+apps+%E2%9C%A8;Learning+React%2C+Node%2C+SQL+%26+DSA+%F0%9F%9A%80;Debug+%E2%86%92+Learn+%E2%86%92+Repeat+%F0%9F%A4%8D" alt="Typing intro" />
+  </a>
+</p>
 
-<h3 align="center">
-Aspiring Data Analyst | Web Developer | Computer Science Engineering Student
-</h3>
+# `khushbu@github:~$ whoami`
+
+```text
+╭────────────────────────────────────────────╮
+│  Hello, World! 👋                          │
+│                                            │
+│  Name     : Khushbu Raut                   │
+│  Role     : Third Year CSE Student         │
+│  Stack    : React | Node | SQL | Python    │
+│  Focus    : Web Development & Analytics    │
+│  Status   : Building, breaking, fixing...  │
+╰────────────────────────────────────────────╯
+```
+
+---
+
+### `$ git log --graph --contributions`
 
 <p align="center">
-Passionate about building web applications, analyzing data, and continuously learning new technologies.
+  <img src="./contrib-heatmap.svg" alt="GitHub contribution heatmap" width="100%" />
 </p>
 
 ---
 
-- 🔭 I’m currently working on **Web Development & Data Analytics Projects**
+### `$ ./whoami --visual`
 
-- 🌱 I’m currently learning **React.js, JavaScript & Data Analytics**
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="./khushbu-ascii.svg" alt="Khushbu's ASCII portrait" width="100%" />
+    </td>
+    <td align="center" width="50%">
+      <img src="./info-card.svg" alt="Khushbu's terminal profile card" width="100%" />
+    </td>
+  </tr>
+</table>
 
-- 📫 How to reach me on **LinkedIn**
+---
 
-- 👩‍💻 All of my projects are available on **GitHub**
+### `$ cat about.md`
 
-<h3 align="left">Connect with me:</h3>
+Hi! I'm Khushbu, a third-year Computer Science Engineering student at JD College of Engineering & Management, Nagpur. I like building things for the web and finding stories inside data.
 
-<p align="left">
-<a href="https://www.linkedin.com/in/khushburaut/" target="_blank">
-<img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
-</a>
+- 🌱 Currently learning React.js, Node.js, SQL and Python
+- 📊 Exploring data analytics alongside web development
+- 🧩 Practicing Data Structures & Algorithms
+- 🎯 Aiming to become a Full Stack Developer
+- ✨ Small steps every day, big progress over time
 
-<a href="https://leetcode.com/u/Khushburaut/" target="_blank">
-<img align="center" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/leetcode/leetcode-original.svg" alt="LeetCode" height="30" width="40" />
-</a>
+### `$ ls projects/`
 
-<a href="https://github.com/khushburaut" target="_blank">
-<img align="center" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" height="30" width="40" />
-</a>
-</p>
+- 🤖 **Aiaware**: an AI-focused project (add a one-line description here)
+- 🏛️ **Smart Digital Twin**: a digital twin platform for club operations with AI-based analytics, prediction and strategic decision support (React, Node.js, MySQL, Python ML)
 
-<h3 align="left">Languages and Tools:</h3>
+### `$ cat stack.txt`
 
-<p align="left">
+```text
+Frontend   [React.js · HTML · CSS · JavaScript]
+Backend    [Node.js · Express]
+Database   [MySQL]
+Data/ML    [Python · Pandas · Scikit-learn]
+Learning   [DSA · SQL · Consistency: always ON]
+```
 
-<a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/>
-</a>
+---
 
-<a href="https://isocpp.org/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/>
-</a>
+### `$ git stats --profile`
 
-<a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
-</a>
-
-<a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/>
-</a>
-
-<a href="https://www.python.org/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-</a>
-
-<a href="https://react.dev/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/>
-</a>
-
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-</a>
-
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" width="40" height="40"/>
-</a>
-
-<a href="https://www.figma.com/" target="_blank" rel="noreferrer">
-<img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/>
-</a>
-
-<a href="https://powerbi.microsoft.com/" target="_blank" rel="noreferrer">
-<img src="https://img.icons8.com/color/48/power-bi.png" alt="powerbi" width="40" height="40"/>
-</a>
-
-</p>
 <p align="center">
-✨ <b>Learning • Building • Growing</b> ✨
+  <img src="https://github-readme-stats.vercel.app/api?username=khushburaut&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=khushburaut&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
+</p>
+
+### `$ connect --with khushbu`
+
+<p align="center">
+  <a href="https://github.com/khushburaut">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/khushburaut/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
+
+<p align="center">
+  <i>Open to learning, collaboration and new opportunities! 🚀</i>
+</p>
+
+---
+
+<p align="center">
+  <i>Keep learning. Keep building. Keep going. ✨</i>
 </p>
