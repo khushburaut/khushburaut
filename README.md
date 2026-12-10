@@ -48,7 +48,7 @@ Hi! I'm Khushbu, a third-year Computer Science Engineering student at JD College
 
 ### `$ ls projects/`
 
-- 🤖 **Aiaware**: an AI-focused project (add a one-line description here)
+- 🤖 **Aiaware**: an AI-focused project that aware air with hyperlocal Air Quality Intelligence.
 - 🏛️ **Smart Digital Twin**: a digital twin platform for club operations with AI-based analytics, prediction and strategic decision support (React, Node.js, MySQL, Python ML)
 
 ### `$ cat stack.txt`
